@@ -8,3 +8,4 @@ date
 
 echo "Current user:"
 whoami
+echo "My second Jenkins build!"
