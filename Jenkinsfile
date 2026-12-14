@@ -27,6 +27,17 @@ pipeline {
                 '''
             }
         }
+	stage('Code Review') {
+            steps {
+                echo 'Performing code review checks...'
+
+                 sh '''
+	         echo "Checking application file..."
+		 test -f app.sh
+		 echo "Basic checks passed!"
+	         '''
+	    }
+	}
 
         stage('Test') {
             steps {
